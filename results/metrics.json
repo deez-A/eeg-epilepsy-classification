@@ -1,0 +1,70 @@
+{
+  "recordings": 89,
+  "windows": 801,
+  "features": 11,
+  "excluded_recordings": 1,
+  "class_counts": [
+    531,
+    270
+  ],
+  "majority_baseline": {
+    "accuracy": 0.6629213483146067,
+    "balanced_accuracy": 0.5,
+    "precision": 0.0,
+    "sensitivity": 0.0,
+    "specificity": 1.0,
+    "macro_f1": 0.39864864864864863,
+    "roc_auc": 0.5,
+    "average_precision": 0.33707865168539325,
+    "confusion_matrix": [
+      [
+        531,
+        0
+      ],
+      [
+        270,
+        0
+      ]
+    ]
+  },
+  "loro": {
+    "accuracy": 0.6704119850187266,
+    "balanced_accuracy": 0.6667608286252353,
+    "precision": 0.5086206896551724,
+    "sensitivity": 0.6555555555555556,
+    "specificity": 0.6779661016949152,
+    "macro_f1": 0.6522614255268766,
+    "roc_auc": 0.7491525423728814,
+    "average_precision": 0.5833366538264018,
+    "confusion_matrix": [
+      [
+        360,
+        171
+      ],
+      [
+        93,
+        177
+      ]
+    ]
+  },
+  "group_kfold": {
+    "accuracy": 0.6729088639200999,
+    "balanced_accuracy": 0.6768361581920904,
+    "precision": 0.510989010989011,
+    "sensitivity": 0.6888888888888889,
+    "specificity": 0.664783427495292,
+    "macro_f1": 0.6580448158093699,
+    "roc_auc": 0.7503522354746459,
+    "average_precision": 0.5958304647487423,
+    "confusion_matrix": [
+      [
+        353,
+        178
+      ],
+      [
+        84,
+        186
+      ]
+    ]
+  }
+}

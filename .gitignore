@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.env
+*.pdf
+*.docx
+*.zip
+*.csv
+*.pkl
+*.joblib
+data/*
+!data/README.md
+
+# Private research inputs and local artifacts
+*.ipynb
+*.edf
+*.mat
+*.npy
+*.npz
+.pytest_cache/
+.DS_Store
